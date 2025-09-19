@@ -1,0 +1,2 @@
+# hazardsimulator
+gra o hazardzie
